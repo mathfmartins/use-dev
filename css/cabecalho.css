@@ -1,0 +1,6 @@
+.cabecalho__nav_list {
+  display: grid;
+  grid-template-columns: 1fr auto 50% auto auto auto;
+  gap: 40px;
+  list-style-type: none;
+}
